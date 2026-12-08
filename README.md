@@ -13,7 +13,7 @@ Social-Media-Engagement-Analytics/
 │
 ├── Social Media Engagement Analytics.ipynb
 ├── social_media_engagement_5000.csv
-├── SOCIAL MEDIA ENGAGEMENT ANALYTICS USING PYTHON.docx
+├── Project Summary.docx
 └── README.md
 ```
 
@@ -21,7 +21,7 @@ Social-Media-Engagement-Analytics/
 |---|---|
 | `Social Media Engagement Analytics.ipynb` | Jupyter Notebook containing the Python code, analysis and visualizations. |
 | `social_media_engagement_5000.csv` | Original dataset used for the analysis. |
-| `SOCIAL MEDIA ENGAGEMENT ANALYTICS USING PYTHON.docx` | Brief project summary and key findings. |
+| `Project Summary.docx` | Brief project summary and key findings. |
 | `README.md` | Project overview, workflow, tools and results. |
 
 ## Dataset Description
